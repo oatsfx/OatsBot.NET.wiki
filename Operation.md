@@ -1,0 +1,1 @@
+**Legality > AllowAdOT** - Determine whether or not you will allow your users to request Pokémon with an OT that advertises something. If set to `true`, OT names like "User.TV" will be allowed; if set to `false`, OT names like "User.TV" will be defaulted to whatever is in the **Legality > GenerateOT** section.
