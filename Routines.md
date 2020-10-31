@@ -3,6 +3,6 @@
 Example Command: `$trade Zacian @ Cherish Ball`
 (Almost everything can be traded using this, even MissingNo)
 
-**LanRoll** - _This works under the LanTrade routine_ - Similar to `EggRoll`, but it generates any Pokémon species (that are in Pokémon Sword and Shield) with any moves, any ability, any IVs, any shininess, any mark, and any form variant (if applicable). The bot will send an egg containing whatever Pokémon the bot made them. If `DisplayPokeName` is set to `true` then it will display `Receiving: A Really Illegal Egg`.
+**LanRoll** - _This works under the LanTrade routine_ - Similar to `EggRoll`, but it generates any Pokémon species (that are in Pokémon Sword and Shield) with any moves, any ability, any IVs, any shininess, any mark, and any form variant (if applicable). The bot will send an egg containing whatever Pokémon the bot made them. If `DisplayPokeName` is set to `true` then it will display `Receiving: An Illegal Egg`.
 
 Example Command: `$lanroll`
