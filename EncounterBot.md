@@ -1,4 +1,6 @@
-**EncounteringType** - There are 2 more types added to this, those being `LeftToRightDiagonal` and `RightToLeftDiagonal` and they do what they are named. `LeftToRightDiagonal` will walk in a path from top left to bottom right and `RightToLeftDiagonal` will walk in a path from top right to bottom left. For Crown Tundra users, there is an EncounteringType called `Regis` and it is used for soft-resetting Regice, Regirock, Registeel, Regieleki, and Regidrago (NOT Regigigas). The only set up you will need is to save in front of the statue in the dungeon and have ldm_mitn ([Link](https://github.com/spacemeowx2/ldn_mitm/releases/tag/v1.6.0)) installed.
+**EncounteringType** - There are 3 more types added to this, those being `LeftToRightDiagonal`, `RightToLeftDiagonal`, and `Regis`.
+* `LeftToRightDiagonal` will walk in a path from top left to bottom right and `RightToLeftDiagonal` will walk in a path from top right to bottom left.
+* `Regis`: This is for Crown Tundra users, and it is used for soft-resetting Regice, Regirock, Registeel, Regieleki, and Regidrago (NOT Regigigas). The only set up you will need is to save in front of the statue in the dungeon and have [ldn_mitm](https://github.com/spacemeowx2/ldn_mitm/releases/tag/v1.6.0) installed on your Switch. ![Regirock Statue](https://i.imgur.com/lG1hzXZ.png)
 
 **InvertStartingMovement** - This will switch the direction of the first movement. Say the `HorizontalLine` EncounteringType starts going left while this is set to `false`, when this is set to `true` it will start by going right instead of left.
 
