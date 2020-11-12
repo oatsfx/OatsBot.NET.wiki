@@ -10,3 +10,5 @@ Example Command: `$trade Zacian @ Cherish Ball`
 **LanRoll** - _This works under the LanTrade routine_ - Similar to `EggRoll`, but it generates any Pokémon species (that are in Pokémon Sword and Shield) with any moves, any ability, any IVs, any shininess, any mark, and any form variant (if applicable). The bot will send an egg containing whatever Pokémon the bot made them. If `DisplayPokeName` is set to `true` then it will display `Receiving: An Illegal Egg`.
 
 Example Command: `$lanroll`
+
+**Another Note about LAN** - Pokemon Sword and Shield likes to kick players off of LAN mode after a certain amount of time (idk why, but it's dumb). I am, hopefully, going to figure out how to get the bot to boot into LAN mode before every trade (it's the part where it has to press 3 buttons at the same time).
