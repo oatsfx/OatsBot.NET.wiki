@@ -11,4 +11,6 @@ Example Command: `$trade Zacian @ Cherish Ball`
 
 Example Command: `$lanroll`
 
-**Another Note about LAN** - Pokemon Sword and Shield likes to kick players off of LAN mode after a certain amount of time (idk why, but it's dumb). I am, hopefully, going to figure out how to get the bot to boot into LAN mode before every trade (it's the part where it has to press 3 buttons at the same time).
+__*Another Note about LAN*__ - In your X menu, it is *required* to have Options pre-selected so that the bot can boot into LAN mode before every LAN trade. Example below. 
+***
+![Options](https://i.imgur.com/xm70JPg.png)
