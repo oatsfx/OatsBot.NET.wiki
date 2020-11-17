@@ -3,7 +3,7 @@
 ## Getting your Computer to Connect to your Switch
 1. Open Command Prompt (**Control + X then hit C** or **Control + R and type "cmd"**).
 
-2. In Command Prompt, type "ipconfig" then hit Enter. Take note of your IPv4 Address (ex. 192.168.0.61)
+2. In Command Prompt, type "ipconfig" then hit Enter. Take note of your IPv4 Address (ex. 192.168.0.61) and Default Gateway (ex. 192.168.0.1).
 
       ![Command Prompt](https://i.imgur.com/HnuM1Po.png)
 
@@ -17,7 +17,7 @@
 
       ![Network Properties](https://cdn.discordapp.com/attachments/397846250797662212/778018960909139998/unknown.png)
 
-6. Use the following IP settings. *NOTE: The IP Address should be what your computer's was (refer to Step 2). Mine happened to be 192.168.0.61, yours is most likely going to be different.* *ANOTHER NOTE: The 3rd number of the IP Address __must__ match the 3rd number of the Gateway.*
+6. Use the following IP settings. *NOTE: The IP Address should be what your computer's was (refer to Step 2). Mine happened to be 192.168.0.61, yours is most likely going to be different.* *ANOTHER NOTE: The Default Gateway should be the address from the Command Prompt (refer to Step 2).*
 
       ![IP Settings](https://cdn.discordapp.com/attachments/397846250797662212/778019577825198120/unknown.png)
 
