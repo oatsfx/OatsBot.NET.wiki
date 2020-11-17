@@ -17,7 +17,7 @@
 
       ![Network Properties](https://cdn.discordapp.com/attachments/397846250797662212/778018960909139998/unknown.png)
 
-6. Use the following IP settings. *NOTE: The IP Address should be what your computer's was (refer to Step 2). Mine happened to be 192.168.0.61, yours is most likely going to be different.*
+6. Use the following IP settings. *NOTE: The IP Address should be what your computer's was (refer to Step 2). Mine happened to be 192.168.0.61, yours is most likely going to be different.* *ANOTHER NOTE: The 3rd number of the IP Address __must__ match the 3rd number of the Gateway.*
 
       ![IP Settings](https://cdn.discordapp.com/attachments/397846250797662212/778019577825198120/unknown.png)
 
