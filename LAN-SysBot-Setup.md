@@ -1,13 +1,13 @@
 **Before reading this, you should already know how to set up LAN play on your Nintendo Switch. ([Guide for LAN Play](http://www.lan-play.com/install))**
 
 ## Getting your Computer to Connect to your Switch
-1. Open Command Prompt (**Control + X then hit C** or **Control + R and type "cmd"**).
+1. Open Command Prompt (**Control + X then hit C** or **Windows Key + R and type "cmd"**).
 
 2. In Command Prompt, type "ipconfig" then hit Enter. Take note of your IPv4 Address (ex. 192.168.0.61) and Default Gateway (ex. 192.168.0.1).
 
       ![Command Prompt](https://i.imgur.com/HnuM1Po.png)
 
-3. Hit **Control + R** to open Run and type "ncpa.cpl". Then hit **OK**.
+3. Hit **Windows Key + R** to open Run and type "ncpa.cpl". Then hit **OK**.
 
       ![Run with ncpa.cpl](https://cdn.discordapp.com/attachments/397846250797662212/778020164398219264/unknown.png)
 
