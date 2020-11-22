@@ -11,6 +11,6 @@ Example Command: `$trade [with PK8 file attached]`
 
 Example Command: `$lanroll`
 
-__*Another Note about LAN*__ - In your X menu, it is *required* to have Options pre-selected so that the bot can boot into LAN mode before every LAN trade. Example below. 
+__*Another Note about LAN*__ - In your X menu, it is *required* to have Options pre-selected and in the top left corner so that the bot can boot into LAN mode before every LAN trade. Example below. 
 ***
 ![Options](https://i.imgur.com/tpV3zfU.png)
