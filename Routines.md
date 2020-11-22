@@ -13,4 +13,4 @@ Example Command: `$lanroll`
 
 __*Another Note about LAN*__ - In your X menu, it is *required* to have Options pre-selected so that the bot can boot into LAN mode before every LAN trade. Example below. 
 ***
-![Options](https://i.imgur.com/xm70JPg.png)
+![Options](https://i.imgur.com/tpV3zfU.png)
