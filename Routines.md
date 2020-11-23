@@ -1,4 +1,4 @@
-**PowerUp** - There is a new trade routine called `PowerUp` (works on FlexTrade) and this routine allows users to make their Pokemon battle ready. They can also include EVs so they don't have to use vitamins like Iron. Thanks Rat!
+**PowerUp** - There is a new trade routine called `PowerUp` (works on FlexTrade) and this routine allows users to make their Pokemon battle ready. They can also include EVs so they don't have to use vitamins like Iron. Thanks Rat for the idea!
 
 Example Command: `$powerup <EVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe>`
 
