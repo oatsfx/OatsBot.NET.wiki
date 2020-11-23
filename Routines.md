@@ -1,6 +1,6 @@
 **PowerUp** - There is a new trade routine called `PowerUp` (works on FlexTrade) and this routine allows users to make their Pokemon battle ready. They can also include EVs so they don't have to use vitamins like Iron. Thanks Rat!
 
-Example Command: `$powerup EVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe`
+Example Command: `$powerup <EVs: 30 HP / 30 Atk / 30 Def / 30 SpA / 30 SpD / 30 Spe>`
 
 **LanTrade** - There is a new trade routine called `LanTrade` (which HAS to be the the bot type under the "Bots" tab, if the routine is working, it will show up as a blue square instead of the normal green) and this routine allows bot hosts to trade Pokémon that are not allowed to be traded over the internet. Showdown Sets are disabled for this Routine, because Showdown Sets can be incomplete and crash your game. **NOTE:** Under the Legality section in the Operation tab, it is required to set `VerifyLegality` set to `false` so the bot does not reject illegal Pokémon since this is the whole point of this routine. More LAN play information located here: http://www.lan-play.com/install
 
