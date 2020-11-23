@@ -4,4 +4,4 @@ Koi's fork: https://github.com/Koi-3088/ForkBot.NET/wiki
 
 Official SysBot: https://github.com/kwsch/SysBot.NET/wiki
 
-**Formatting:** `<Angle Brackets>` signify _required_ arguments. `[Square Brackets]` signify _optional_ arguments.
+**Formatting:** `<Angle Brackets>` signify _optional_ arguments. `[Square Brackets]` signify _required_ arguments.
