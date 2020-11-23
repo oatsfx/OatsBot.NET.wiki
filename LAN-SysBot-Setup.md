@@ -1,4 +1,4 @@
-**Before reading this, you should already know how to set up LAN play on your Nintendo Switch. ([Guide for LAN Play](http://www.lan-play.com/install))**
+**THIS IS FOR BOT HOSTS ONLY! Before reading this, you should already know how to set up LAN play on your Nintendo Switch. ([Guide for LAN Play](http://www.lan-play.com/install))**
 
 ## Getting your Computer to Connect to your Switch
 1. Open Command Prompt (**Control + X then hit C** or **Windows Key + R and type "cmd"**).
