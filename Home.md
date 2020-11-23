@@ -1,5 +1,4 @@
-Welcome to the **OatsBot.NET** wiki! _This is not the entire SysBot.NET wiki_; this wiki just covers any features that I have added or changed myself. I've decided to make this fork to help others and to make changes to my liking.
+Welcome to the **OatsBot.NET** wiki! _This is not the entire SysBot.NET wiki_; this wiki just covers any features that are unique to this fork. Any features that are unique to Koi's fork or the official SysBot are linked below.
 
-Features unique to Koi's fork: https://github.com/Koi-3088/ForkBot.NET/wiki
-
-Features for the official SysBot: https://github.com/kwsch/SysBot.NET/wiki
+Koi's fork: https://github.com/Koi-3088/ForkBot.NET/wiki
+Official SysBot: https://github.com/kwsch/SysBot.NET/wiki
