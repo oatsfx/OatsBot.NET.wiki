@@ -1,4 +1,4 @@
-**THIS IS FOR BOT HOSTS ONLY! Before reading this, you should already know how to set up LAN play on your Nintendo Switch. ([Guide for LAN Play](http://www.lan-play.com/install)) It is highly recommended that bot hosts run LAN bots on servers they own, so that the public servers are not flooded.**
+**THIS IS FOR BOT HOSTS ONLY! Before reading this, you should already know how to set up [LAN play](http://www.lan-play.com/install) on your Nintendo Switch. It is highly recommended that bot hosts run LAN bots on servers they own, so that the public servers are not flooded.**
 
 ## Getting your Computer to Connect to your Switch
 1. Open Command Prompt (**Control + X then hit C** or **Windows Key + R and type "cmd"**).
