@@ -1,0 +1,3 @@
+**BootLanBeforeEachTrade** - This will open your X menu and select Options (HAVE OPTIONS IN THE TOP LEFT CORNER OF THE MENU). Helpful feature when using LanTrade that boots into LAN mode before every trade.
+
+**RequeueWhenSpecificIgnNotFound** - Helpful feature that allows users to request the bot to only trade them if it matches their IGN. This is helpful against trade snipers if you are trading on a LAN server.
